@@ -14,7 +14,7 @@ Uso o Claude, IA da Anthropic, como copiloto para criar ferramentas que resolvem
 <source media="(max-width: 600px)" srcset="projetos-m1.svg">
 <img src="projetos.svg" alt="GawPDF, Gawanda e automações" width="100%">
 </picture>
-<a href="https://github.com/gwouchan/Gerenciador_PDF/releases/latest"><picture><source media="(max-width: 600px)" srcset="botao-m.svg"><img src="botao-pc.svg" alt="Baixar o GawPDF para Windows" width="34.8%"></picture></a>
+<a href="https://github.com/gwouchan/Gerenciador_PDF/releases/latest"><picture><source media="(max-width: 600px)" srcset="botao-m.svg"><img src="botao-pc.svg" alt="Baixar o GawPDF para Windows" width="100%"></picture></a>
 <picture>
 <source media="(max-width: 600px)" srcset="projetos-m2.svg">
 <img src="vazio.svg" alt="" width="100%">
