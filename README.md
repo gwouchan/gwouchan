@@ -11,11 +11,14 @@ Uso o Claude, IA da Anthropic, como copiloto para criar ferramentas que resolvem
 <p><img src="t-projetos.svg" alt="Projetos feitos com Claude" width="340"></p>
 
 <picture>
-<source media="(max-width: 600px)" srcset="projetos-m.svg">
+<source media="(max-width: 600px)" srcset="projetos-m1.svg">
 <img src="projetos.svg" alt="GawPDF, Gawanda e automações" width="100%">
 </picture>
-
-<p align="center"><a href="https://github.com/gwouchan/Gerenciador_PDF/releases/latest"><img src="botao.svg" width="300" alt="Baixar o GawPDF para Windows"></a></p>
+<a href="https://github.com/gwouchan/Gerenciador_PDF/releases/latest"><picture><source media="(max-width: 600px)" srcset="botao-m.svg"><img src="botao-pc.svg" alt="Baixar o GawPDF para Windows" width="34.8%"></picture></a>
+<picture>
+<source media="(max-width: 600px)" srcset="projetos-m2.svg">
+<img src="vazio.svg" alt="" width="100%">
+</picture>
 
 <p><img src="t-esp32.svg" alt="Nas horas vagas: ESP32" width="340"></p>
 
